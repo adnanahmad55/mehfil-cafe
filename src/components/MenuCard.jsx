@@ -1,16 +1,6 @@
 import React from 'react';
-import { Plus } from 'lucide-react';
-import { useCart } from '../context/CartContext';
-import toast from 'react-hot-toast';
 
 export default function MenuCard({ item }) {
-  const { addToCart } = useCart();
-
-  const handleAddToCart = () => {
-    addToCart(item);
-    toast.success(`${item.name} added to cart!`);
-  };
-
   return (
     <div className="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 group flex flex-col h-full border border-gray-100 hover:border-cafe-gold/30">
       <div className="relative h-56 overflow-hidden">
@@ -43,14 +33,7 @@ export default function MenuCard({ item }) {
           <h3 className="text-xl font-bold text-cafe-dark">{item.name}</h3>
           <span className="text-lg font-bold text-cafe-gold ml-4">₹{item.price}</span>
         </div>
-        <p className="text-gray-500 mb-6 flex-grow">{item.description}</p>
-        
-        <button 
-          onClick={handleAddToCart}
-          className="w-full py-3 bg-cafe-light text-cafe-dark border border-cafe-brown rounded-xl flex items-center justify-center gap-2 hover:bg-cafe-dark hover:text-white transition-colors font-medium mt-auto group-hover:bg-cafe-dark group-hover:text-white"
-        >
-          <Plus size={18} /> Add to Cart
-        </button>
+        <p className="text-gray-500 mb-2 flex-grow">{item.description}</p>
       </div>
     </div>
   );

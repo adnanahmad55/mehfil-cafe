@@ -14,7 +14,6 @@ function App() {
     <div className="min-h-screen flex flex-col font-sans">
       <Toaster position="top-center" />
       <Navbar />
-      <CartDrawer />
       <main className="flex-grow">
         <Routes>
           <Route path="/" element={<Home />} />

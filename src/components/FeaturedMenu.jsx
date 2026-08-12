@@ -1,18 +1,9 @@
 import React from 'react';
 import { menuItems } from '../data/menu';
 import { Link } from 'react-router-dom';
-import { useCart } from '../context/CartContext';
-import { Plus } from 'lucide-react';
-import toast from 'react-hot-toast';
 
 export default function FeaturedMenu() {
-  const { addToCart } = useCart();
   const featured = menuItems.filter(item => item.popular).slice(0, 6);
-
-  const handleAddToCart = (item) => {
-    addToCart(item);
-    toast.success(`${item.name} added to cart!`);
-  };
 
   return (
     <section className="py-20 bg-cafe-beige/30">
@@ -56,14 +47,7 @@ export default function FeaturedMenu() {
                   <h3 className="text-xl font-bold text-cafe-dark">{item.name}</h3>
                   <span className="text-lg font-bold text-cafe-gold">₹{item.price}</span>
                 </div>
-                <p className="text-gray-500 mb-6 h-12 overflow-hidden">{item.description}</p>
-                
-                <button 
-                  onClick={() => handleAddToCart(item)}
-                  className="w-full py-3 bg-cafe-dark text-white rounded-xl flex items-center justify-center gap-2 hover:bg-cafe-brown transition-colors font-medium"
-                >
-                  <Plus size={18} /> Add to Cart
-                </button>
+                <p className="text-gray-500 mb-2 h-12 overflow-hidden">{item.description}</p>
               </div>
             </div>
           ))}

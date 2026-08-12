@@ -5,19 +5,19 @@ export default function Testimonials() {
   const reviews = [
     {
       id: 1,
-      name: "Rahul",
+      name: "Adnan",
       text: "Great ambience, delicious food and a perfect place to hang out with friends.",
       rating: 5
     },
     {
       id: 2,
-      name: "Priya",
+      name: "Shahrukh",
       text: "The cold coffee and pasta were amazing. Definitely coming back!",
       rating: 5
     },
     {
       id: 3,
-      name: "Arjun",
+      name: "Pankaj",
       text: "Beautiful cafe with a really comfortable atmosphere.",
       rating: 5
     }

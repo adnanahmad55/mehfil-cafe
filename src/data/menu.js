@@ -28,7 +28,7 @@ export const menuItems = [
     description: "Cubes of paneer marinated in spices and grilled.",
     price: 249,
     category: "Starters",
-    image: "https://images.unsplash.com/photo-1599487641380-526fe3e3d629?auto=format&fit=crop&q=80&w=800",
+    image: "https://imgs.search.brave.com/Q_vmyMUJhKCtdOg2VUxllavBfN4Q3UOLOIz7ZRsEV-w/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9pbWcu/bWFnbmlmaWMuY29t/L3ByZW1pdW0tcGhv/dG8vcGFuZWVyLXRp/a2thLWlzLWluZGlh/bi1jdWlzaW5lLWRp/c2gtd2l0aC1ncmls/bGVkLXBhbmVlci1j/aGVlc2Utd2l0aC12/ZWdldGFibGVzLXNw/aWNlcy1pbmRpYW4t/Zm9vZF83ODEzMjUt/NTUzMy5qcGc_c2Vt/dD1haXNfaHlicmlk/Jnc9NzQwJnE9ODA",
     vegetarian: true,
     popular: true
   },
@@ -78,7 +78,7 @@ export const menuItems = [
     description: "Classic Italian coffee with steamed milk foam.",
     price: 129,
     category: "Coffee",
-    image: "https://images.unsplash.com/photo-1517701550927-30cf0baabc74?auto=format&fit=crop&q=80&w=800",
+    image: "https://imgs.search.brave.com/6slUUbXUVSKWWNL2M0q-IFC5-Jrh17RaHQsMHVhJyWY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9jZG4u/Y3JlYXRlLnZpc3Rh/LmNvbS9hcGkvbWVk/aWEvc21hbGwvMTAx/OTc2MzcyL3N0b2Nr/LXBob3RvLWNhcHB1/Y2Npbm8td2l0aC1i/ZWF1dGlmdWwtZm9h/bQ",
     vegetarian: true,
     popular: false
   },
